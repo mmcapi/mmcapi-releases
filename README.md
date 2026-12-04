@@ -14,22 +14,23 @@
 
 ## 平台与下载
 
-### 1.0.18 正式版（2026 年 12 月 3 日）
+### 1.0.19 正式版（2026 年 12 月 4 日）
 
-- 在管理中心的「灵动岛设置」中可以开启或关闭浮窗。重启应用后开关仍然生效，再次开启时会保留原有模块配置。
-- **macOS** 现已支持桌面灵动岛。启用后，可以从菜单栏按需调出浮窗。
+- **全客户端思考档位与能力升级**：供应商「使用」弹窗为 Codex、Claude、Gemini、DeepSeek Harness 与 Antigravity 统一提供同行并排的「默认模型 + 思考档位」配置（默认启用 High）；开放 Codex 四档思考与并行工具调用，新增 Claude 思考强度与 Haiku / Sonnet / Opus 自动角色分流，并将 DeepSeek Harness 默认上下文与输出上限提升至 200K / 16K。
+- **Antigravity 全平台原生支持**：「Antigravity 账号切换」现已原生支持 macOS、Windows 与 Linux，可在自定义 API Key 网关与个人 Google 账号间一键切换并重启客户端，完整展开 Gemini 4 系列思考档位。
+- **界面与交互优化**：统一供应商配置弹窗、账号切换弹窗与下拉选择器的双列对齐、内边距留白与滚动布局。
 
 **MMCAPI 提供 Windows 和 macOS 版本。** 当前版本的安装包如下：
 
 | 操作系统 | 适用设备 | 可用版本 | 安装包 |
 | --- | --- | --- | --- |
-| Windows | x64（Intel / AMD 64 位） | **v1.0.18 正式版** | [EXE 安装版（推荐）](https://github.com/mmcapi/mmcapi-releases/releases/download/v1.0.18/mmcapi-v1.0.18-Windows-x64-setup.exe) · [MSI 安装版](https://github.com/mmcapi/mmcapi-releases/releases/download/v1.0.18/mmcapi-v1.0.18-Windows.msi) |
-| macOS | Apple Silicon / Intel Mac（通用版） | **v1.0.18 正式版** | [DMG 安装包](https://github.com/mmcapi/mmcapi-releases/releases/download/v1.0.18/mmcapi-v1.0.18-macOS.dmg) |
+| Windows | x64（Intel / AMD 64 位） | **v1.0.19 正式版** | [EXE 安装版（推荐）](https://github.com/mmcapi/mmcapi-releases/releases/download/v1.0.19/mmcapi-v1.0.19-Windows-x64-setup.exe) · [MSI 安装版](https://github.com/mmcapi/mmcapi-releases/releases/download/v1.0.19/mmcapi-v1.0.19-Windows.msi) |
+| macOS | Apple Silicon / Intel Mac（通用版） | **v1.0.19 正式版** | [DMG 安装包](https://github.com/mmcapi/mmcapi-releases/releases/download/v1.0.19/mmcapi-v1.0.19-macOS.dmg) |
 | Windows | ARM64 | 本次未发布原生安装包 | — |
 
-**Windows x64 和 macOS（Apple Silicon / Intel 通用版）均已更新至 v1.0.18。** Windows 安装包未做商业代码签名。
+**Windows x64 和 macOS（Apple Silicon / Intel 通用版）均已更新至 v1.0.19。** Windows 安装包未做商业代码签名。
 
-[查看 1.0.18 更新说明与使用注意事项](https://github.com/mmcapi/mmcapi-releases/releases/tag/v1.0.18)。
+[查看 1.0.19 更新说明与使用注意事项](https://github.com/mmcapi/mmcapi-releases/releases/tag/v1.0.19)。
 
 平台版本可能分批准备。本表按实际可用包体维护；正式更新清单同时包含 Windows 和 macOS，下载时请以 [Release 附件](https://github.com/mmcapi/mmcapi-releases/releases) 为准。
 
@@ -68,11 +69,12 @@ MMCAPI（原 mmc-switch）是一款面向 AI 编程工具用户的桌面管理�
 | 功能 | 你可以做什么 |
 | --- | --- |
 | **统一供应商工作区** | 在首页管理多个供应商的接口地址、密钥和模型配置，同一连接可供多个客户端共用；原有高级界面可从设置进入。 |
-| **模型目录与客户端默认模型** | 添加供应商后同步模型目录，搜索和管理启用模型，并为所选客户端分别设置默认模型。 |
+| **模型目录与客户端默认模型** | 添加供应商后同步模型目录，搜索和管理启用模型，并为所选客户端分别设置默认模型与思考档位。 |
 | **使用数据总览** | 查看累计请求、缓存命中率和平均首字响应时间，了解当前统计范围内的使用情况。 |
 | **每家供应商独立图表** | 分别查看请求、缓存和响应时间趋势，观察不同供应商的实际表现。 |
 | **客户端配置与启动** | 将供应商应用到所选客户端，并通过启动、重启入口加载配置；多个客户端的应用结果分别反馈。 |
 | **Claude 桌面端配置与启动** | 同步供应商的 API 和模型配置并打开本机 Claude 桌面客户端。 |
+| **Antigravity 账号与网关切换** | 在 macOS、Windows 与 Linux 上切换自定义 API Key 网关与个人 Google 账号，预设思考档位并重启启动客户端。 |
 | **Harness 独立配置** | Harness 的聚合配置独立保存，设置默认模型时不会覆盖 Codex 的选择。 |
 | **聚合供应商** | 将多个 API 供应商组合为统一的接入地址和 Key，直接应用到客户端，并按协议能力提供可用模型；按请求模型和供应商优先级选择来源，同一优先级内随机分配。 |
 | **聚合连接保护** | 客户端仍在使用聚合时，阻止移除最后一个成员或拆分全部成员，避免现有连接失效。 |
@@ -91,7 +93,7 @@ MMCAPI（原 mmc-switch）是一款面向 AI 编程工具用户的桌面管理�
 
 ## 下载与安装
 
-按上方下载表选择对应平台的安装包，或进入对应版本的 Release 页面，展开 **Assets（附件）** 下载。Windows x64 和 macOS 当前均为 v1.0.18。
+按上方下载表选择对应平台的安装包，或进入对应版本的 Release 页面，展开 **Assets（附件）** 下载。Windows x64 和 macOS 当前均为 v1.0.19。
 
 - **Windows x64**：推荐下载以 `Windows-x64-setup.exe` 结尾的安装程序；需要 MSI 格式时，选择 `Windows.msi`。
 - **macOS（Apple Silicon / Intel）**：下载 `macOS.dmg`，打开后将 MMCAPI 拖入“应用程序”文件夹。上方下载表提供已发布版本的直接入口。
